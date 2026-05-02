@@ -36,31 +36,7 @@ A aplicação simula diferentes níveis de água e apresenta mensagens com cores
 
 ---
 
-## ▶️ Como Executar
 
-### 1. Instalar dependência
-
-```bash
-pip install colorama
-```
-
-### 2. Executar o programa
-
-```bash
-python main.py
-```
-
----
-
-## 📂 Estrutura do Projeto
-
-```
-controle-nivel-agua/
-├── main.py
-└── README.md
-```
-
----
 
 ## 💡 Exemplo de Saída
 
@@ -90,6 +66,4 @@ Jonathan Gonçalves
 
 ---
 
-## 📄 Licença
 
-Este projeto é para fins educacionais.
